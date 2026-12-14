@@ -1,4 +1,12 @@
-# Saient Mobile
+# Saient Mobile · Android source and Wan 2.1 experiments
+
+**Looking for the Android app?** [Download Saient on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app) or [check device support](https://saient.co.uk/mobile#requirements). The public 0.2.0 release includes offline chat, image generation and Wan 2.2 5B video on eligible phones. It is free for ages 16 and over.
+
+[Watch a Galaxy S26 Ultra clip](https://saient.co.uk/wan-5b-on-android) · [Compare SDXL and Klein](https://saient.co.uk/android-image-generator) · [Current product showcase](https://github.com/SaientAI/saient-mobile-showcase)
+
+## Earlier Android build
+
+The source and build notes below cover the earlier Wan 2.1 implementation. For the Google Play release, use the [0.2.0 setup instructions](https://saient.co.uk/help#android).
 
 Saient is a local-first mobile AI app. The app owns and ships the Quartz ARM64
 runtime; language models are downloaded separately into the app's private
@@ -10,7 +18,7 @@ running on the phone's own Vulkan GPU.
 recorded on the device with Wi-Fi and mobile data switched off, so there is no
 network path a cloud call could take.
 
-## Current features
+## Features in this source tree
 
 - On-device chat through Quartz's localhost HTTP/SSE API
 - First-run model guidance, Downloads-folder GGUF imports, device-aware model sizing, and reloadable app-private chat history
@@ -47,11 +55,11 @@ npm run test:security
 npm run doctor
 ```
 
-The current release is exercised on a physical ARM64 Samsung SM-S921B running
+The earlier build was exercised on a physical ARM64 Samsung SM-S921B running
 Android 16. iOS native code must be compiled and exercised on macOS with
 Xcode before an iOS release.
 
-## Production release
+## Packaging this source tree
 
 Run `npm run android:signing:init` once to establish the Android upload key,
 then run `npm run android:release`. The release command fails closed without
