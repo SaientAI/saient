@@ -1,12 +1,14 @@
 # Saient Mobile · Android source and Wan 2.1 experiments
 
-**Looking for the Android app?** [Download Saient on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app) or [check device support](https://saient.co.uk/mobile#requirements). The public 0.2.0 release includes offline chat, image generation and Wan 2.2 5B video on eligible phones. It is free for ages 16 and over.
+**Looking for the Android app?** [Download Saient on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app) or [check device support](https://saient.co.uk/mobile#requirements). Saient 0.2.1 is free for ages 16 and over. On supported phones, Wan 2.2 5B now uses the NPU for text-to-video.
+
+Saient reports [27 seconds to generate one short clip from text](https://saient.co.uk/android-ai-benchmarks#text-to-video). The phone also checks each frame, so preview can take longer. Clips with a start or end image use the CPU. [Try a prompt](https://saient.co.uk/mobile#text-to-video).
 
 [Watch a Galaxy S26 Ultra clip](https://saient.co.uk/wan-5b-on-android) · [Compare SDXL and Klein](https://saient.co.uk/android-image-generator) · [Current product showcase](https://github.com/SaientAI/saient-mobile-showcase)
 
 ## Earlier Android build
 
-The source and build notes below cover the earlier Wan 2.1 implementation. For the Google Play release, use the [0.2.0 setup instructions](https://saient.co.uk/help#android).
+The source and build notes below cover the earlier Wan 2.1 implementation. For the Google Play release, use the [Android setup instructions](https://saient.co.uk/help#android).
 
 Saient is a local-first mobile AI app. The app owns and ships the Quartz ARM64
 runtime; language models are downloaded separately into the app's private
